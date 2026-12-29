@@ -15,12 +15,12 @@
  */
 package org.tensorflow.lite.examples.recommendation;
 
-import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Switch;
 import android.widget.TextView;
+import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
 import org.tensorflow.lite.examples.recommendation.MovieFragment.OnListFragmentInteractionListener;
 import org.tensorflow.lite.examples.recommendation.data.MovieItem;
